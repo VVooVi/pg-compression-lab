@@ -1,0 +1,5 @@
+# Python 3.11–3.12 x64. Сервер PostgreSQL 18 устанавливается отдельно.
+--only-binary=:all:
+psycopg[binary]==3.3.10
+lz4==4.4.5
+zstandard==0.26.0

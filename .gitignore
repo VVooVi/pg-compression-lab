@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+/data/*.csv
+/results/raw/
+/data/compression-datasets.zip
+!/local-tools/**/*.pyd
+
+# Локальные материалы курсовой
+/docs/project-guide.md
+/docs/demo.md
+/docs/methodology.md
+/docs/report.md
+/data/README.md
+/results/README.md
